@@ -16,7 +16,7 @@
 - Ethan: c,d
 - Nick: e,f
 - John: g,h
-James: tbd
+- James: tbd
 
 # 2025-11-05
 tbd
