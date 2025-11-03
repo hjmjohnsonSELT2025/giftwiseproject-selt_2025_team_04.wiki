@@ -12,10 +12,10 @@
   - Tyler suggests Jetbrains YouTrack
 
 ### Action Items
-Tyler: a,b
-Ethan: c,d
-Nick: e,f
-John: g,h
+- Tyler: a,b
+- Ethan: c,d
+- Nick: e,f
+- John: g,h
 James: tbd
 
 # 2025-11-05
