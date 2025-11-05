@@ -1,6 +1,6 @@
 # 2025-11-03 (In Person Meeting)
 
-## Attendance: Nick, Tyler, Ethan, John (We have not met James yet)
+## Attendance: Nick, Tyler, Ethan, John
 
 ### Summary
 - Each person will write user stories for two requirements
@@ -16,7 +16,15 @@
 - Ethan: c,d
 - Nick: e,f
 - John: g,h
-- James: tbd
 
-# 2025-11-05
-tbd
+# 2025-11-05 (In person meeting)
+
+## Attendance: Tyler, Ethan, John, James
+
+### Summary
+- Reassigning user stories
+- finish user stories by friday and meet with TA
+
+### Action items:
+- Ethan: c
+- James: d
