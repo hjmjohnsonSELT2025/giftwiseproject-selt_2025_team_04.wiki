@@ -31,7 +31,12 @@
 
 # 2025-11-07
 
-###
+## Attendance: Everyone
+
+### Summary
+- All user stories done
+- No road blocks
 
 ### Action Items:
 - Nick: Add lofi drawings into project summary wiki page
+- Everyone: Add short paragraph about features assigned user stories cover
