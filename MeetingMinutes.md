@@ -28,3 +28,10 @@
 ### Action items:
 - Ethan: c
 - James: d
+
+# 2025-11-07
+
+###
+
+### Action Items:
+- Nick: Add lofi drawings into project summary wiki page
