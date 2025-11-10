@@ -40,3 +40,30 @@
 ### Action Items:
 - Nick: Add lofi drawings into project summary wiki page
 - Everyone: Add short paragraph about features assigned user stories cover
+
+# 2025-11-10
+
+## Attendance: Everyone
+
+### Summary:
+- Must start coding in ruby and deploy
+- implement some features
+
+### Action Items:
+- John: 
+  - Deploy to heroku
+  - Gifts model/views/tests
+- Ethan:
+  - Recipients
+- Tyler:
+  - User Login/Signin
+- Nick:
+  - Gift idea generation
+- James:
+  - Events Model/views/tests
+
+
+### Questions:
+- Do we need to do third party auth?
+
+
