@@ -18,6 +18,13 @@ Users can set up events and invite other users to participate. Events will help 
 ## Collaborations
 Users will be able to share potential gift ideas with others and provide feedback on them by leaving comments. Gifts can configured to be hidden from certain users to not spoil the present.
 
+## Gift Suggestions
+Users will be able to generate context-aware gift ideas from both recipient and event data. Caching results from a LLM and returning structured JSON for a clean UI to allow quick reviewing, comparing, and sharing. 
+
+## Notifications & Reminders
+Users will have website and email reminders to nudge users when events are coming up or when gifts should be bought for events. Users also will receive weekly reminders of events in upcoming week or users next scheduled events.  
+
+
 ## Technical details
 Users can log in with an external provider. Each user will have a persistent session for convenience. Users can set notifications preferences for email reminders. 
 
