@@ -66,4 +66,18 @@
 ### Questions:
 - Do we need to do third party auth?
 
+# 2025-11-12
+
+## Attendance: Everyone
+
+### Summary:
+- improve wiki
+- we need to setup rspec
+
+### Action Items:
+- Everyone make branch for all their features
+- Add stuff to project summary
+- John: Setup db and cucumber, get pr, host on heroku
+- need rspec and cucumber
+
 
