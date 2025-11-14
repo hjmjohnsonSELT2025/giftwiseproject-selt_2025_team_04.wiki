@@ -2,11 +2,27 @@
 ## Team 04
 
 ### Goals
+[x] Log in/Sign in/OAuth
+[x] Create events models and views
+[x] Gift mvc and tests
+[x] Recipients model & view
+ - Update to have a created_by fk and link_to fk
+[x] Gift suggestions and reminders
+[ ] Profile Customization      
 
 ### What went well
+Team communication and merge requests have been smooth.
+Writing the login feature was very easy with devise. No major git issues.
 
 ### What went poorly
+It was difficult getting the ball rolling since some features required others to be implemented first such as Recipients needed a user table first.
+Writing code when someone else was already working on it.  
+Keeping branches up to date after PRs.
 
 ### What we learned
+Perform more communications on Teams instead of in person so we can interact at all hours.  
+Pull from main often.
+Keep github project up to date with status so no duplicate work.
 
-### Improvements
+### Conclusion
+We completed most of our features and we have a working build on heroku.
