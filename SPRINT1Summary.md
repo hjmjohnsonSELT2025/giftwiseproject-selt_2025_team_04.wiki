@@ -25,4 +25,4 @@ Pull from main often.
 Keep github project up to date with status so no duplicate work.
 
 ### Conclusion
-We completed most of our features and we have a working build on heroku.
+We completed most of our features and we have a working build on heroku. Our project meetings have been very productive, being able to hash out issues in person and clearly defining our objectives have been a strength.
