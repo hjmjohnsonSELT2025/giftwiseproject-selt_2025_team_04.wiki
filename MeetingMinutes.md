@@ -91,6 +91,7 @@
 - what features to do next sprint?
 - Need to release tag for project
 - Sprint retrospective
+- Update issue status in github project
 
 ### Action Items:
 
