@@ -28,6 +28,10 @@ Users will have website and email reminders to nudge users when events are comin
 ## Technical details
 Users can log in with an external provider. Each user will have a persistent session for convenience. Users can set notifications preferences for email reminders. 
 
+##Project Diagram
+<img width="801" height="762" alt="image" src="https://github.com/user-attachments/assets/613c914f-1e47-422b-bfbd-65b16f199c0f" />
+
+
 ## Lofi UI
 <img width="718" height="392" alt="Screenshot 2025-11-07 at 12 19 09 PM" src="https://github.com/user-attachments/assets/3a61c2f7-9479-409e-bf3a-9cf4b374f52e" />
 <img width="715" height="385" alt="Screenshot 2025-11-07 at 1 55 42 PM" src="https://github.com/user-attachments/assets/c9f172c6-171d-4e6f-832b-6bfc376d521b" />
