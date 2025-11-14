@@ -18,6 +18,7 @@ Writing the login feature was very easy with devise. No major git issues.
 It was difficult getting the ball rolling since some features required others to be implemented first such as Recipients needed a user table first.
 Writing code when someone else was already working on it.  
 Keeping branches up to date after PRs.
+Not writing tests first and or testing some controller actions proved difficult when there is not an associated view.
 
 ### What we learned
 Perform more communications on Teams instead of in person so we can interact at all hours.  
