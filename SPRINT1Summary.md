@@ -2,13 +2,13 @@
 ## Team 04
 
 ### Goals
-[x] Log in/Sign in/OAuth
-[x] Create events models and views
-[x] Gift mvc and tests
-[x] Recipients model & view
+- [x] Log in/Sign in/OAuth
+- [x] Create events models and views
+- [x] Gift mvc and tests
+- [x] Recipients model & view
  - Update to have a created_by fk and link_to fk
-[x] Gift suggestions and reminders
-[ ] Profile Customization      
+- [x] Gift suggestions and reminders
+- [ ] Profile Customization      
 
 ### What went well
 Team communication and merge requests have been smooth.
