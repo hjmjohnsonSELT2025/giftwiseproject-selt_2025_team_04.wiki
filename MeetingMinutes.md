@@ -98,6 +98,12 @@
 - User 
 
 ### Action Items:
+- finish rest of PRs
+- create simplecov report
+- tag heroku release
+- add link to GRADING.json
+- add diagrams and lofi diagrams to Sprint1Summary
+- Update status on project
 
 
 
