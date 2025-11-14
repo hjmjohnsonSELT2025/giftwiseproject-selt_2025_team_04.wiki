@@ -87,6 +87,7 @@
 ### Summary:
 - Lots of pull requests getting added. Be sure to pull early to ensure main works with your branch and run migrations
 - Need PR's in quick so we can deploy
+- RAILS_ENV=test rails db:seed
 - Progress update?
 - what features to do next sprint?
 - Need to release tag for project
