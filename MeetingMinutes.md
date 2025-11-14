@@ -82,7 +82,7 @@
 
 # 2025-11-14
 
-## Attendance: ?
+## Attendance: Everyone
 
 ### Summary:
 - Lots of pull requests getting added. Be sure to pull early to ensure main works with your branch and run migrations
