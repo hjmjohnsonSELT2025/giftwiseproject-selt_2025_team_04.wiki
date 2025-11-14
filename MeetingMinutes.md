@@ -94,6 +94,9 @@
 - Sprint retrospective
 - Update issue status in github project
 
+- Gift belongs to recipients, users, and events
+- User 
+
 ### Action Items:
 
 
