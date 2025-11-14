@@ -80,4 +80,12 @@
 - John: Setup db and cucumber, get pr, host on heroku
 - need rspec and cucumber
 
+# 2025-11-14
+
+## Attendance: ?
+
+### Summary:
+- Lots of pull requests getting added. Be sure to pull early to ensure main works with your branch and run migrations
+- Need PR's in quick so we can deploy
+
 
