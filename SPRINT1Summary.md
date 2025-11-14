@@ -1,7 +1,12 @@
-# Sprint 1 Retrospective
+# Sprint 1 Retrospective (2025/11/14)
+## Team 04
 
-## Issues
+### Goals
 
-## Feature Completion
+### What went well
 
-## Conclusion
+### What went poorly
+
+### What we learned
+
+### Improvements
