@@ -32,5 +32,9 @@ We completed most of our features and we have a working build on heroku. Our pro
 
 
 ### Appendix
-Model ER Diagram
+#### Model ER Diagram
 <img width="801" height="762" alt="image" src="https://github.com/user-attachments/assets/f91b4047-783f-4378-b9e7-a7ec60150efe" />
+
+#### Sprint Storyboard
+<img alt="drawing" width="600" src="https://github.com/user-attachments/assets/5e8e709d-ada5-464f-b1c2-3c02f768edb2" />
+
