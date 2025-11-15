@@ -21,6 +21,7 @@ It was difficult getting the ball rolling since some features required others to
 Writing code when someone else was already working on it.  
 Keeping branches up to date after PRs.
 Not writing tests first and or testing some controller actions proved difficult when there is not an associated view.
+Last minute PRs that need resolving.
 
 ### What we learned
 Perform more communications on Teams instead of in person so we can interact at all hours.  
