@@ -29,3 +29,8 @@ Keep github project up to date with status so no duplicate work.
 
 ### Conclusion
 We completed most of our features and we have a working build on heroku. Our project meetings have been very productive, being able to hash out issues in person and clearly defining our objectives have been a strength.
+
+
+### Appendix
+Model ER Diagram
+<img width="801" height="762" alt="image" src="https://github.com/user-attachments/assets/f91b4047-783f-4378-b9e7-a7ec60150efe" />
