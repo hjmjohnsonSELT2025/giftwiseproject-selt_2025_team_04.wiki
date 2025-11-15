@@ -3,7 +3,7 @@
 
 ### Goals
 - [x] Log in/Sign in/OAuth
-- [x] Create events models and views
+- [ ] Create events models and views
 - [x] Gift mvc and tests
 - [x] Recipients model & view
  - Update to have a created_by fk and link_to fk
