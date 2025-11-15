@@ -8,11 +8,13 @@
 - [x] Recipients model & view
  - Update to have a created_by fk and link_to fk
 - [x] Gift suggestions and reminders
-- [ ] Profile Customization      
+- [ ] Profile Customization  
+- [ ] Gift Deletion
+- [ ] Recipient Deletion    
 
 ### What went well
-Team communication and merge requests have been smooth.
-Writing the login feature was very easy with devise. No major git issues.
+Team communication and merge requests have been smooth. We had at least one person test and review each merge request.
+Writing the login feature was very easy with devise. No major git issues. 
 
 ### What went poorly
 It was difficult getting the ball rolling since some features required others to be implemented first such as Recipients needed a user table first.
@@ -22,7 +24,7 @@ Not writing tests first and or testing some controller actions proved difficult 
 
 ### What we learned
 Perform more communications on Teams instead of in person so we can interact at all hours.  
-Pull from main often.
+Pull from main often. Using github mobile app helps stay connected to team project status.
 Keep github project up to date with status so no duplicate work.
 
 ### Conclusion
