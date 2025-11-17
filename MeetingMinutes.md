@@ -105,5 +105,23 @@
 - add diagrams and lofi diagrams to Sprint1Summary
 - Update status on project
 
+# 2025-11-14
 
+## Attendance: Everyone
+
+### Summary:
+- Try to get PR's done before break
+- sprint planning
+- need to make more commits
+- Merge remaining sprint 1 PR's
+- add .idea to .gitignore
+- Delete old branches
+- We are very busy this week
+
+### Action Items:
+- Tyler: Create recipient for self/customize profile
+- Ethan: Filtering through recipients
+- James: Assign recipients to events, create separate view
+- John: Assign gifts to recipients, edit/delete gifts
+- Nick: Add gifts to events, finish old pr
 
