@@ -28,7 +28,7 @@ Users will have website and email reminders to nudge users when events are comin
 ## Technical details
 Users can log in with an external provider. Each user will have a persistent session for convenience. Users can set notifications preferences for email reminders. 
 
-##Project Diagram
+## Project Diagram
 <img width="801" height="762" alt="image" src="https://github.com/user-attachments/assets/613c914f-1e47-422b-bfbd-65b16f199c0f" />
 
 
