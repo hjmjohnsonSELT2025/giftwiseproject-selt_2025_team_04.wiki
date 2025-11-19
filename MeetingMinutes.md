@@ -105,7 +105,7 @@
 - add diagrams and lofi diagrams to Sprint1Summary
 - Update status on project
 
-# 2025-11-14
+# 2025-11-17
 
 ## Attendance: Everyone
 
@@ -124,4 +124,16 @@
 - James: Assign recipients to events, create separate view
 - John: Assign gifts to recipients, edit/delete gifts
 - Nick: Add gifts to events, finish old pr
+
+# 2025-11-19
+
+## Attendance:
+
+### Summary
+- Completed 10 issues last sprint. We have 16 issues currently open. Goal 12 to increase velocity.
+- Attach sprint2 milestone and assign issue to self to current issues being worked on.
+
+### Action Items:
+- Nick: Resolve PR review
+- 
 
