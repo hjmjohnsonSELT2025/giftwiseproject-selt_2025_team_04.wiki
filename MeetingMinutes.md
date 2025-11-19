@@ -127,13 +127,14 @@
 
 # 2025-11-19
 
-## Attendance:
+## Attendance: Everyone
 
 ### Summary
 - Completed 10 issues last sprint. We have 16 issues currently open. Goal 12 to increase velocity.
 - Attach sprint2 milestone and assign issue to self to current issues being worked on.
+- dont edit old create table. Start creating change tables
+- Start creating reviews for PRs
 
 ### Action Items:
-- Nick: Resolve PR review
-- 
+- Everyone: assign issues to self and select milestone to sprint2
 
