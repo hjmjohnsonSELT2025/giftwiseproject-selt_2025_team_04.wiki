@@ -2,6 +2,9 @@
 ## Team 04
 
 ### Goals
+- [] Complete 12 issues
+- [x] Recipient deletion
+- [x] Recipient searching
 
 ### What went well
 
