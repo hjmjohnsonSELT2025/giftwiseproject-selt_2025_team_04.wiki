@@ -6,6 +6,7 @@
 - [x] Recipient deletion
 - [x] Recipient searching
 - [x] Gift editing and deleting
+- [x] Profile Customization
 - [x] Gift/recipient linking
 
 ### What went well
