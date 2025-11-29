@@ -25,3 +25,4 @@ We learned about the difficulties in trying to get large amounts of work done du
 <img alt="drawing" width="600" src="https://github.com/user-attachments/assets/d5e5207d-207d-48d4-929e-8d2e397715c1" />
 
 ### Sprint Storyboard
+<img alt="drawing" width="600" src="https://github.com/user-attachments/assets/7eddeda1-3a08-430d-b7ac-77c732d59252" />
