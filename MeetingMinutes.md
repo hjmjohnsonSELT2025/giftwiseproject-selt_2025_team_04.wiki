@@ -138,3 +138,28 @@
 ### Action Items:
 - Everyone: assign issues to self and select milestone to sprint2
 
+# 2025-12-01
+
+## Attendance: Everyone
+
+### Summary
+- How to integrate recipients with actual users?
+- No tests this week so more time to work on features
+- Lots of stories half done
+  - Comments threads work for gifts but not events
+- Everyone completed ~ 1.5 stories -> did not reach target velocty
+- Sprint3 goal is to hit 12 issues done
+- Add stories for sprint3
+  - friends
+  - chat
+  - make gifts only from an event
+- Storyboard next meeting
+
+### Action Items:
+- Make github action to run tests
+- Add confirm prompt when deleting
+- Tyler: Flush out friend feature
+- James: Add recipients to an event
+- Pair programming tuesday 4:00pm in person meet at same meeting spot.
+ 
+
