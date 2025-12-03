@@ -162,7 +162,7 @@
 - James: Add recipients to an event
 - Pair programming Tuesday 4:00pm in person meet at same meeting spot.
  
-# Special Meeting: 2025-12-02
+# Special Meeting: 2025-12-02 (2 hours)
 
 ## Attendance: Everyone
 
@@ -175,3 +175,18 @@
 - modify recipients table to reference the user it represents, if exists
 - gifts will now be created from a recipient page -> change how gift controller works
 - create new or reuse recipients for each event -> link them to users if needed
+
+# 2025-12-03
+
+## Attendance: Everyone
+
+### Summary
+- Tyler: Added github action to run tests
+- Nick: Really close on finishing suggests
+- James: Can now add users to events
+- John: Adjusting gift models
+- Ethan: Working on fixing views based on last meeting
+
+### Action Items
+- Ethan: Work on reminders
+- Else: Continue working on current items
