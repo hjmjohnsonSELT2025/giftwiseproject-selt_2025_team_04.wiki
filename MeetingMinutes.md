@@ -160,6 +160,18 @@
 - Add confirm prompt when deleting
 - Tyler: Flush out friend feature
 - James: Add recipients to an event
-- Pair programming tuesday 4:00pm in person meet at same meeting spot.
+- Pair programming Tuesday 4:00pm in person meet at same meeting spot.
  
+# Special Meeting: 2025-12-02
 
+## Attendance: Everyone
+
+### Summary
+- Storyboard drawn to show entire project workflow
+- Discussed how to link events/recipients/gifts
+
+### Action Items
+- modify gift table to become "gift ideas": notes, idea status (idea, bought, liked)
+- modify recipients table to reference the user it represents, if exists
+- gifts will now be created from a recipient page -> change how gift controller works
+- create new or reuse recipients for each event -> link them to users if needed
