@@ -190,3 +190,14 @@
 ### Action Items
 - Ethan: Work on reminders
 - Else: Continue working on current items
+
+# 2025-12-05
+
+## Attendance: Everyone
+
+### Summary
+- Suggestions almost done
+
+Action Items:
+- Fix tests for changing views
+- Change views to fit latest storyboard
