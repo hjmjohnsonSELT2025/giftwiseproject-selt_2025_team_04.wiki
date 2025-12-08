@@ -198,6 +198,21 @@
 ### Summary
 - Suggestions almost done
 
-Action Items:
+### Action Items:
 - Fix tests for changing views
 - Change views to fit latest storyboard
+
+# 2025-12-08
+
+## Attendance: Everyone
+
+### Summary
+- Collab session thursday
+- get merge requests in by thursday so merge friday
+
+### Action Items:
+- Tyler: reminders (on website) 4pm
+- merge ethans branch (Tyler help)
+- Nick: Add api to find cheapest item
+- merge james branch (adding friends to event) merge before james
+
