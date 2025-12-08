@@ -207,11 +207,11 @@
 ## Attendance: Everyone
 
 ### Summary
-- Collab session thursday
+- Collab session thursday and tuesday @ 4pm
 - get merge requests in by thursday so merge friday
 
 ### Action Items:
-- Tyler: reminders (on website) 4pm
+- Tyler: reminders (on website) also fix date inputs
 - merge ethans branch (Tyler help)
 - Nick: Add api to find cheapest item
 - merge james branch (adding friends to event) merge before james
