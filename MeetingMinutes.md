@@ -216,3 +216,16 @@
 - Nick: Add api to find cheapest item
 - merge james branch (adding friends to event) merge before james
 
+# Special Meeting: 2025-12-09 (3 hours)
+
+## Attendance: Everyone
+
+### Summary
+- Worked on merging all current branches.
+- Updating/fixing tests to work with final views.
+- Work through any changes causing bugs
+
+### Action Items
+- modify gift and gift suggestions to hold optimal pricing
+- modify views to work with all tests
+- Complete all tests
