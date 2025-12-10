@@ -229,3 +229,19 @@
 - modify gift and gift suggestions to hold optimal pricing
 - modify views to work with all tests
 - Complete all tests
+
+# 2025-12-10
+
+## Attendance: Everyone
+
+### Summary
+- Project really close to finishing
+- Just need to integrate everything
+
+### Action Items:
+- Nick: Gift ideas
+- James: Event comments
+- Tyler: Integrate everything and reminders
+- John: gifts
+- Ethan: Fix tests
+- Everyone: Create slides
