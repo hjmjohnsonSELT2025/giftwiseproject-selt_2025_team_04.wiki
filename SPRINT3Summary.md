@@ -35,3 +35,4 @@ Rails tests.
 ### Appendix
 
 #### Sprint Storyboard
+<img alt="drawing" width="600" src="https://github.com/user-attachments/assets/d5eb65da-63f8-4919-b488-f7f56b7321f1" />
