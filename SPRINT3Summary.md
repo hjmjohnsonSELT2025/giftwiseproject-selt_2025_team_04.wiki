@@ -21,7 +21,7 @@ Accidentally committing master.key and fighting with git to remove history.
 
 
 ### What we learned
-You can divide the project view by sprint milestones. Pair programming increased our productivity while integrating features together.
+You can divide the project view by sprint milestones. Pair programming increased our productivity while integrating features together. Deleting old branches helps with team organization.
 
 ### Conclusion
 We are happy with our final product.
