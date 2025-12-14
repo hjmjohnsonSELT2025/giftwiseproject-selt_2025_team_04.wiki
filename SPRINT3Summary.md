@@ -22,7 +22,7 @@ With pair programming and long group meetings, we experienced higher success whe
 We hit our issues completed goal! We were also able to clean up some ActiveRecord queries and make our website look more presentable. 
 
 ### What went poorly
-Accidentally committing master.key and fighting with git to remove history. Due to how fast and often we changed our views, which made it difficult to maintain cucumber tests. Our commit history is skewed due to variable commit lengths.
+Accidentally committing master.key and fighting with git to remove history. Due to how fast and often we changed our views, we made it difficult to maintain cucumber tests. Our commit history is skewed due to variable commit lengths.
 
 
 ### What we learned
