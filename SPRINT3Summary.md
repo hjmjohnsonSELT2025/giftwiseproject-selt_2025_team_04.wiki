@@ -19,7 +19,7 @@ Team communication and merge requests have been smooth. We had at least one pers
 
 With pair programming and long group meetings, we experienced higher success when working together. It was easier to figure out issues, talk through architecture, and clear up confusion.
 
-We hit our issues completed goal! We were also able to clean up some ActiveRecord queries and make our website look more presentable. 
+We hit our issues completed goal! Total issues complete is 17 and our goal was 12. We were also able to clean up some ActiveRecord queries and make our website look more presentable. 
 
 ### What went poorly
 Accidentally committing master.key and fighting with git to remove history. Due to how fast and often we changed our views, we made it difficult to maintain cucumber tests. Our commit history is skewed due to variable commit lengths.
