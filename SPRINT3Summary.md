@@ -14,7 +14,7 @@
 ### What went well
 Team communication and merge requests have been smooth. We had at least one person test and review each merge request. Adding the github actions to run our tests allowed us to see which tests were passing, allowing faster reviews. No major git issues. 
 
-Pair programming and long group meetings, we experienced higher success when working together. It was easier to figure out issues, talk through architecture and really any confusion. 
+With pair programming and long group meetings, we experienced higher success when working together. It was easier to figure out issues, talk through architecture, and clear up confusion. 
 
 ### What went poorly
 Accidentally committing master.key and fighting with git to remove history.
@@ -24,7 +24,7 @@ Accidentally committing master.key and fighting with git to remove history.
 You can divide the project view by sprint milestones. Pair programming increased our productivity while integrating features together. Deleting old branches helps with team organization.
 
 ### Conclusion
-We are happy with our final product.
+The final product implements the features we set out to complete at the beginning of the project.
 
 
 ### Appendix
