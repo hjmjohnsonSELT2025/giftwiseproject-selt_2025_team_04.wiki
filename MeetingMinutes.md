@@ -245,3 +245,16 @@
 - John: gifts
 - Ethan: Fix tests
 - Everyone: Create slides
+
+
+# Special Meeting 2025-12-11 (3 hours)
+
+## Attendance: Everyone
+
+### Summary
+- Pair Programming
+- Testing
+- Fix testing
+
+### Action Items:
+- Everyone: Fix tests made by merging, finishing touches
